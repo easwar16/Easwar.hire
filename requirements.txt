@@ -1,0 +1,10 @@
+playwright
+pdfplumber
+weasyprint
+flask
+schedule
+pyyaml
+requests
+beautifulsoup4
+lxml
+groq

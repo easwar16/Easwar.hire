@@ -1,0 +1,51 @@
+# ============================================================
+# Job Pipeline Configuration
+# ============================================================
+# Copy this file to config.yaml and fill in your details:
+#   cp config.example.yaml config.yaml
+#
+# NEVER commit config.yaml — it contains your passwords and API keys.
+# ============================================================
+
+# --- LinkedIn credentials ---
+linkedin:
+  email: your.email@example.com
+  password: your-linkedin-password
+  job_titles:
+    - Software Developer
+    - Frontend Developer
+    # Add more titles relevant to your search:
+    # - React Native Developer
+    # - Full Stack Developer
+    # - Mobile Developer
+  locations:
+    - Remote
+    - Your City, Country
+    # Add more locations:
+    # - Bangalore, India
+    # - London, UK
+
+# --- Path to your master resume PDF ---
+# Used by the tailor module to generate job-specific resumes.
+# Tilde (~) expands to your home directory.
+resume_path: ~/Documents/my_resume.pdf
+
+# --- Telegram notifications ---
+# 1. Create a bot with @BotFather on Telegram → copy the bot_token
+# 2. Get your chat_id from @userinfobot on Telegram
+telegram:
+  bot_token: '123456789:AABBccDDeeFFggHHiiJJkkLLmmNNooP'
+  chat_id: '123456789'
+
+# --- Groq (free LLM for resume tailoring + outreach) ---
+# Sign up at https://console.groq.com → create an API key
+# Free tier: 30 req/min, 1000 req/day — enough for 300+ jobs/day
+groq:
+  api_key: 'gsk_your_groq_api_key_here'
+  model: 'llama-3.3-70b-versatile'
+
+# --- Outreach (optional) ---
+# Hunter.io: sign up free at https://hunter.io for 25 email lookups/month
+# Leave empty to skip — the pipeline still works without it.
+outreach:
+  hunter_api_key: ''

@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+tracker/jobs.db
+pipeline.log
+resumes/generated/
+jobs_export.csv
+linkedin_cookies.json
+config.yaml
